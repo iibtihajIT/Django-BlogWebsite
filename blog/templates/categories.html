@@ -1,0 +1,12 @@
+{% extends 'master.html' %}
+
+{% block content %}
+    <h1>Categories</h1>
+    <hr>
+    <ul>
+        {% for category in categories %}
+            <li>{{ category.name }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Back to Main Page</a>
+{% endblock %}

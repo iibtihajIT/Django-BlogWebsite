@@ -1,0 +1,12 @@
+{% extends 'master.html' %}
+
+{% block content %}
+    <h1>Comments</h1>
+    <hr>
+    <ul>
+        {% for comment in comments %}
+            <li>"{{ comment.content }}" on Post ID: {{ comment.post.id }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Back to Main Page</a>
+{% endblock %}
